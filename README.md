@@ -5,6 +5,7 @@ This repository holds organization-wide profile content and shared configuration
 ## What lives here
 
 * [`profile/README.md`](profile/README.md) — The public overview displayed on the [Four-Corner Circle GitHub organization page](https://github.com/four-corner-circle).
+* [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md) — The code of conduct for every repository of the organization that has none of its own.
 
 ## Our projects
 
