@@ -1,4 +1,4 @@
-# Four-Corner Circle
+# Welcome to Four-Corner Circle (4C²)'s home on GitHub
 
 **The 4C² Method** is a mental model for balancing time and attention across four corners: **Build, Organize, Craft, and Recover**.
 
