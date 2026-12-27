@@ -1,6 +1,6 @@
 # Code of Conduct
 
-This is the Code of Conduct for every project of Four-Corner Circle.
+This is the Code of Conduct for every project of 4C².
 
 ## Our Pledge
 
@@ -50,7 +50,7 @@ When an incident does occur, it is important to report it promptly. To report a 
 - **Write to charles@fourcornercircle.com.** Only the Community Moderators read what is sent there.
 - **Use "Report content" on GitHub.** It is in the menu at the top right of an issue, a pull request, a discussion or a comment. Where the repository accepts such reports, you can send yours to the people who look after it. You can always send it to GitHub Support.
 
-The Community Moderators are the people at Four-Corner Circle who look after its projects. Today that is a very small group, so we cannot promise how soon an answer comes. If your report is about one of them, send it to GitHub Support, with "Report content".
+The Community Moderators are the people at 4C² who look after its projects. Today that is a very small group, so we cannot promise how soon an answer comes. If your report is about one of them, send it to GitHub Support, with "Report content".
 
 Community Moderators take reports of violations seriously and will make every effort to respond in a timely manner. They will investigate all reports of code of conduct violations, reviewing messages, logs, and recordings, or interviewing witnesses and other participants. Community Moderators will keep investigation and enforcement actions as transparent as possible while prioritizing safety and confidentiality. In order to honor these values, enforcement actions are carried out in private with the involved parties, but communicating to the whole community may be part of a mutually agreed upon resolution.
 
@@ -81,7 +81,7 @@ Our community spaces are on GitHub, so the means are the ones GitHub gives: a co
 
 ## Scope
 
-This Code of Conduct applies within all community spaces, and also applies when an individual is officially representing the community in public or other spaces. Our community spaces are the repositories of the Four-Corner Circle organization on GitHub, with their issues, pull requests and discussions. Examples of representing our community include using an official email address, posting via an official social media account, or acting as an appointed representative at an online or offline event.
+This Code of Conduct applies within all community spaces, and also applies when an individual is officially representing the community in public or other spaces. Our community spaces are the repositories of the 4C² organization on GitHub, with their issues, pull requests and discussions. Examples of representing our community include using an official email address, posting via an official social media account, or acting as an appointed representative at an online or offline event.
 
 ## Attribution
 
