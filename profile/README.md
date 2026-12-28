@@ -1,6 +1,6 @@
 ## Welcome to the GitHub home of 4C²
 
-**The 4C² Method** is a mental model for balancing time and attention across four domain corners: **Organize, Build, Craft,** and **Recover**.
+**The 4C² Method** is a mental model for balancing your energy, measured in time and attention, across four domain corners: **Organize, Build, Craft,** and **Recover**.
 
 A **4C² System** is your own practical implementation of that method. To help you get started, we build and maintain **4C² Centered**—the reference implementation that lets you talk to your AI assistant like jotting a note while keeping everything privately in plain-text files you own.
 
